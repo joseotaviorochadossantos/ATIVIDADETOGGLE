@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Toggle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="cartoes"    id="cartoes">
+        <article class="cartao">
+            <img src="https://curitibacult.com.br/wp-content/uploads/2020/02/buraco-do-padre-ponta-grossa-1024x768.jpg"  alt="O Buraco do Padre é um parque natural localizado em Ponta Grossa, Paraná, conhecido por sua formação geológica única, com destaque para a furna do Buraco do Padre, uma espécie de dolina ou poço vertical com 38 metros de profundidade">
+
+
+            <div class="texto">
+            <h3> Buraco do padre </h3>
+            <p>Um excelnte local turistico.</p>
+            <button>Saiba mais</button>
+        </div>
+        </article>
+    </main>
+    <button class="alternar" alternar onclick="esconder()">alternar</button>
+    <script>
+        function esconder(){
+            var elemento = document.getElementById("cartoes");
+            elemento.classList.toggle("desativa");
+}
+    </Script>
+</body>
+</html>
